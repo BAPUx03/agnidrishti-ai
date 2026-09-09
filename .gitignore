@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+*.tsbuildinfo
+# Environment and runtime data
+.env
+frontend/.env
+frontend/.env.local
+data/raw/
+data/processed/
+models/*.joblib
+models/*.json

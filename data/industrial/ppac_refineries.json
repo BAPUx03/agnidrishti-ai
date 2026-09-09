@@ -1,0 +1,10 @@
+[
+  {"name":"Reliance Jamnagar Refinery", "operator":"Reliance Industries Limited", "state":"Gujarat", "district":"Jamnagar", "facility_type":"refinery"},
+  {"name":"Nayara Vadinar Refinery", "operator":"Nayara Energy Limited", "state":"Gujarat", "district":"Devbhumi Dwarka", "facility_type":"refinery"},
+  {"name":"Indian Oil Panipat Refinery", "operator":"Indian Oil Corporation Limited", "state":"Haryana", "district":"Panipat", "facility_type":"refinery"},
+  {"name":"Indian Oil Koyali Refinery", "operator":"Indian Oil Corporation Limited", "state":"Gujarat", "district":"Vadodara", "facility_type":"refinery"},
+  {"name":"Mangalore Refinery", "operator":"Mangalore Refinery and Petrochemicals Limited", "state":"Karnataka", "district":"Dakshina Kannada", "facility_type":"refinery"},
+  {"name":"Chennai Petroleum Refinery", "operator":"Chennai Petroleum Corporation Limited", "state":"Tamil Nadu", "district":"Chengalpattu", "facility_type":"refinery"},
+  {"name":"Numaligarh Refinery", "operator":"Numaligarh Refinery Limited", "state":"Assam", "district":"Golaghat", "facility_type":"refinery"},
+  {"name":"Bina Refinery", "operator":"Bharat Oman Refineries Limited", "state":"Madhya Pradesh", "district":"Sagar", "facility_type":"refinery"}
+]

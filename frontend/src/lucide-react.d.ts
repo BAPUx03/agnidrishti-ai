@@ -1,0 +1,31 @@
+declare module 'lucide-react' {
+  import { ComponentType } from 'react'
+  export const Flame: ComponentType<any>
+  export const Map: ComponentType<any>
+  export const ShieldCheck: ComponentType<any>
+  export const BarChart3: ComponentType<any>
+  export const Activity: ComponentType<any>
+  export const AlertTriangle: ComponentType<any>
+  export const Bell: ComponentType<any>
+  export const BrainCircuit: ComponentType<any>
+  export const ChevronRight: ComponentType<any>
+  export const CloudRain: ComponentType<any>
+  export const Command: ComponentType<any>
+  export const Database: ComponentType<any>
+  export const Fullscreen: ComponentType<any>
+  export const Layers: ComponentType<any>
+  export const MapPin: ComponentType<any>
+  export const Menu: ComponentType<any>
+  export const MessageSquare: ComponentType<any>
+  export const Navigation: ComponentType<any>
+  export const RefreshCw: ComponentType<any>
+  export const Search: ComponentType<any>
+  export const Send: ComponentType<any>
+  export const Settings: ComponentType<any>
+  export const SlidersHorizontal: ComponentType<any>
+  export const Sun: ComponentType<any>
+  export const Thermometer: ComponentType<any>
+  export const Wind: ComponentType<any>
+  export const X: ComponentType<any>
+  export const Zap: ComponentType<any>
+}
