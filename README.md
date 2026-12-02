@@ -1,3 +1,9 @@
+<div align="center">
+
+![Agnidrishti Ai](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Agnidrishti%20Ai;Professional+web+project)
+
+</div>
+
 # AgniDrishti AI — SIH26162
 
 India-focused AI-enabled GIS platform for detecting, classifying, and monitoring industrial fires and persistent thermal sources. It will combine NASA FIRMS, OpenStreetMap, land-cover, satellite imagery, and weather signals.
